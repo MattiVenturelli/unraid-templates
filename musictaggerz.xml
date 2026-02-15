@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>MusicTaggerz</Name>
+  <Repository>ghcr.io/mattiventurelli/musictaggerz:latest</Repository>
+  <Registry>https://ghcr.io/mattiventurelli/musictaggerz</Registry>
+  <Branch>
+    <Tag>latest</Tag>
+    <TagDescription>Latest stable</TagDescription>
+  </Branch>
+  <Network>bridge</Network>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/MattiVenturelli/musictaggerz/issues</Support>
+  <Project>https://github.com/MattiVenturelli/musictaggerz</Project>
+  <Overview>Automatic music tagger with MusicBrainz integration. Scans your music library, matches albums against MusicBrainz, scores candidates, and auto-tags high-confidence matches while queuing uncertain ones for manual review. Supports audio fingerprinting via AcoustID for improved matching.</Overview>
+  <Category>MediaApp:Music</Category>
+  <WebUI>http://[IP]:[PORT:8765]</WebUI>
+  <Icon>https://raw.githubusercontent.com/MattiVenturelli/unraid-templates/main/icons/musictaggerz.png</Icon>
+  <Config Name="WebUI Port" Target="8765" Default="8765" Mode="tcp" Description="Web interface port" Type="Port" Display="always" Required="true">8765</Config>
+  <Config Name="Music Directory" Target="/music" Default="/mnt/user/Music" Mode="rw" Description="Path to your music library" Type="Path" Display="always" Required="true">/mnt/user/Music</Config>
+  <Config Name="Data Directory" Target="/data" Default="/mnt/user/appdata/musictaggerz" Mode="rw" Description="App data and database" Type="Path" Display="always" Required="true">/mnt/user/appdata/musictaggerz</Config>
+</Container>
